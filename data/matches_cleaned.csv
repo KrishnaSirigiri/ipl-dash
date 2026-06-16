@@ -1,0 +1,6 @@
+id,season,city,date,match_type,player_of_match,venue,neutral_venue,team1,team2,toss_winner,toss_decision,winner,result,result_margin,eliminator,method,umpire1,umpire2,year,month
+1,2008,Bangalore,2008-04-18,Group,SC Ganguly,M. Chinnaswamy Stadium,0,KKR,RCB,Royal Challengers Bangalore,field,KKR,runs,140,0,,Nitin Menon,RE Koertzen,2008,4
+2,2008,Chandigarh,2008-04-19,Group,ML Love Jr,Punjab Cricket Association Stadium,0,Deccan Chargers,CSK,Deccan Chargers,bat,Deccan Chargers,runs,6,0,,A Nayar,SJA Akhtar,2008,4
+3,2008,Mumbai,2008-04-19,Group,BB McCullum,Wankhede Stadium,0,MI,RCB,Mumbai Indians,bat,MI,runs,18,0,,BF Bowden,K Hariharan,2008,4
+4,2008,Delhi,2008-04-19,Group,R Dravid,Delhi Feroz Shah Kotla,0,Delhi Daredevils,RR,Delhi Daredevils,field,RR,runs,3,0,,SH Shukla,A Spreag,2008,4
+5,2008,Hyderabad,2008-04-20,Group,Kumar Sangakkara,Arun Jaitley Stadium,0,Hyderabad Chargers,Bangalore Royals,Hyderabad Chargers,bat,Hyderabad Chargers,runs,22,0,,Asad Rauf,RE Koertzen,2008,4

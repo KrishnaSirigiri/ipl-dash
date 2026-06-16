@@ -1,0 +1,11 @@
+match_id,inning,batting_team,bowling_team,over,ball,batter,non_striker,bowler,runs,extras,wides,noballs,byes,legbyes,is_wicket,dismissal_kind,player_dismissed,dismissal_player,match_date
+1,1,Kolkata Knight Riders,Royal Challengers Bangalore,0,0,SC Ganguly,VVS Laxman,Zaheer Khan,0,0,0,0,0,0,0,NA,NA,NA,2008-04-18
+1,1,Kolkata Knight Riders,Royal Challengers Bangalore,0,1,SC Ganguly,VVS Laxman,Zaheer Khan,1,0,0,0,0,0,0,NA,NA,NA,2008-04-18
+1,1,Kolkata Knight Riders,Royal Challengers Bangalore,0,2,VVS Laxman,SC Ganguly,Zaheer Khan,0,0,0,0,0,0,0,NA,NA,NA,2008-04-18
+1,1,Kolkata Knight Riders,Royal Challengers Bangalore,0,3,VVS Laxman,SC Ganguly,Zaheer Khan,2,0,0,0,0,0,0,NA,NA,NA,2008-04-18
+1,1,Kolkata Knight Riders,Royal Challengers Bangalore,0,4,VVS Laxman,SC Ganguly,Zaheer Khan,0,0,0,0,0,0,1,bowled,VVS Laxman,Zaheer Khan,2008-04-18
+1,1,Kolkata Knight Riders,Royal Challengers Bangalore,0,5,Saurav Ganguly,SC Ganguly,Zaheer Khan,4,0,0,0,0,0,0,NA,NA,NA,2008-04-18
+1,1,Kolkata Knight Riders,Royal Challengers Bangalore,1,0,SC Ganguly,Saurav Ganguly,Zaheer Khan,1,0,0,0,0,0,0,NA,NA,NA,2008-04-18
+1,1,Kolkata Knight Riders,Royal Challengers Bangalore,1,1,Saurav Ganguly,SC Ganguly,AB Devillers,0,0,0,0,0,0,0,NA,NA,NA,2008-04-18
+1,1,Kolkata Knight Riders,Royal Challengers Bangalore,1,2,Saurav Ganguly,SC Ganguly,AB Devillers,2,0,0,0,0,0,0,NA,NA,NA,2008-04-18
+1,1,Kolkata Knight Riders,Royal Challengers Bangalore,1,3,SC Ganguly,Saurav Ganguly,AB Devillers,1,0,0,0,0,0,0,NA,NA,NA,2008-04-18
